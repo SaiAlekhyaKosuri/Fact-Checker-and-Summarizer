@@ -1,0 +1,12 @@
+streamlit
+torch
+transformers
+sentence-transformers
+langchain
+langchain-community
+langchain-core
+faiss-cpu
+google-generativeai
+pypdf
+tiktoken
+regex
