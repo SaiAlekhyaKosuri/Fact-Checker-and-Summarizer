@@ -1,12 +1,13 @@
 streamlit
-torch
 transformers
+torch
 sentence-transformers
 langchain
 langchain-community
 langchain-core
-faiss-cpu
+langchain-text-splitters
 google-generativeai
 pypdf
-tiktoken
-regex
+faiss-cpu
+chromadb
+accelerate
